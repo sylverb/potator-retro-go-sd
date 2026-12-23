@@ -378,7 +378,7 @@ static size_t wsv_getromdata(unsigned char **data)
 {
     uint32_t size = ACTIVE_FILE->size;
     if (size > ram_get_free_size()) {
-        *data = odroid_overlay_cache_file_in_flash(ACTIVE_FILE->path, &size, false);
+        *data = odroid_overlay_cache_file_in_flash_cancellable(ACTIVE_FILE->path, &size, false);
     } else {
         *data = ram_malloc(size);
         if (*data != NULL)
