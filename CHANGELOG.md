@@ -1,20 +1,19 @@
 # Changelog
 
-## [v0.0.1]
-
-Potator (Watara Supervision) as a standalone dynamic core
+## [v1.0.0]
+Stable version release
 
 ### Added
 
-- Hot m6502 / memory / GPU / sound `.text` in ITCM; WRAM/regs on DTCM via `dtc_malloc` (no ITCM data).
+- Nothing.
 
 ### Changed
 
-- (none)
+- Nothing.
 
 ### Fixed
 
-- (none)
+- Nothing.
 
 ### Install
 
